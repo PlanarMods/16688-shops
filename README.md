@@ -14,9 +14,9 @@ A public snapshot of shops on 16688 (16688.com.cn), a Chinese digital-goods / ca
 | 销量合计 / Sum of sales_count | 783,755 |
 | 快照时间 / Snapshot date | 2026-12-26 |
 
-> 说明：列表来自 `S100000`–`S999999` 号段枚举（当前扫到约 `S403000`，其余号段因平台 WAF 限流暂停，解封后继续补全），加上种子链接、外链互导和网页档案等来源。数字会随更新变化，以 `data/stats.json` 为准。
+> 说明：列表由平台公开接口及公开网页线索整理而成，并非全量收录；部分店铺可能尚未收录或已失效，数字随更新变化，以 `data/stats.json` 为准。
 >
-> Note: The list comes from enumerating the `S100000`–`S999999` range (currently scanned up to ~`S403000`; the rest is paused due to platform WAF rate-limiting and will resume later), plus seed links, cross-links and web archives. See `data/stats.json` for live numbers.
+> Note: This list is compiled from the platform's public API and publicly available web sources. It is not exhaustive; some shops may be missing or no longer active. See `data/stats.json` for live numbers.
 
 ## 文件 / Files
 
@@ -29,7 +29,7 @@ A public snapshot of shops on 16688 (16688.com.cn), a Chinese digital-goods / ca
 
 | 字段 / Field | 说明 / Description |
 | --- | --- |
-| `shop_no` | 平台店铺编号（`S` + 6 位数字） / Platform shop number |
+| `shop_no` | 平台店铺编号 / Platform shop number |
 | `alias` | 店铺别名（用于访问链接） / Shop alias used in the URL |
 | `name` | 店铺名称 / Shop name |
 | `url` | 店铺主页链接 / Shop home URL |
