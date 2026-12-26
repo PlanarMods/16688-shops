@@ -45,3 +45,9 @@ A public snapshot of shops on 16688 (16688.com.cn), a Chinese digital-goods / ca
 数据来自平台公开接口，仅供学习、研究及索引用途，不保证完整性与准确性；店铺状态和商品数可能随时变化。请遵守目标网站的使用条款与 robots 协议，勿用于高频请求或滥用。
 
 Data is collected from public endpoints for research and indexing purposes only, with no guarantee of completeness or accuracy. Shop status and counts may change at any time. Respect the target site's terms of service and robots policy; do not use this data for abusive or high-frequency requests.
+
+## 许可 / License
+
+本仓库采用 [MITNC-1.1](LICENSE)（MIT + No Capture License，前称 MIT + NO CLAUDE License）：保留 MIT 式的宽松授权，允许使用、复制、修改、分发和商用，但将符合排除条件的 AI 实验室及其关联方、代理和爬虫排除在授权范围之外，并保留文本与数据挖掘权利。MITNC 中的 “NC” 指 No Capture，不是 NonCommercial。完整条款见 [LICENSE](LICENSE)。
+
+Licensed under [MITNC-1.1](LICENSE) (MIT + No Capture License, formerly MIT + NO CLAUDE License): MIT-style permissive rights to use, copy, modify, distribute and sell the work for everyone except excluded AI labs and their affiliates, agents and crawlers; text and data mining rights are expressly reserved. "NC" stands for No Capture, not NonCommercial. See [LICENSE](LICENSE).
