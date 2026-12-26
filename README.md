@@ -40,23 +40,6 @@ A public snapshot of shops on 16688 (16688.com.cn), a Chinese digital-goods / ca
 | `discovered_from` | 发现来源 / Discovery source |
 | `last_verified_at` | 最近一次复核时间（UTC+8） / Last verified time (UTC+8) |
 
-## 更新方法 / How to update
-
-```bash
-# 1. 从服务端导出一份一致的 SQLite 快照（或直接使用已有的 index16688.db）
-#    Export a consistent SQLite snapshot on the server (or use an existing index16688.db)
-
-# 2. 生成 CSV / JSON / stats
-python scripts/export_shops.py path/to/index16688.db --out data
-
-# 3. 提交更新
-git add data && git commit -m "Update shop list" && git push
-```
-
-导出脚本只读数据库，不会修改源文件。默认只导出 `status='ok'` 的店铺；加 `--include-not-found` 可包含已失效记录。
-
-The exporter opens the database read-only. By default only `status='ok'` shops are exported; pass `--include-not-found` to include dead entries.
-
 ## 免责声明 / Disclaimer
 
 数据来自平台公开接口，仅供学习、研究及索引用途，不保证完整性与准确性；店铺状态和商品数可能随时变化。请遵守目标网站的使用条款与 robots 协议，勿用于高频请求或滥用。
