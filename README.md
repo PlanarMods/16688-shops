@@ -8,11 +8,11 @@ A public snapshot of shops on 16688 (16688.com.cn), a Chinese digital-goods / ca
 
 | 指标 / Metric | 数值 / Value |
 | --- | --- |
-| 活跃店铺（status=ok） / Active shops | 8,488 |
-| 有商品的店铺 / Shops with goods | 2,694 |
-| 店铺详情标注商品数合计 / Sum of item_count | 66,481 |
-| 销量合计 / Sum of sales_count | 783,755 |
-| 快照时间 / Snapshot date | 2026-12-26 |
+| 活跃店铺（status=ok） / Active shops | 23,944 |
+| 有商品的店铺 / Shops with goods | 6,771 |
+| 店铺详情标注商品数合计 / Sum of item_count | 115,510 |
+| 销量合计 / Sum of sales_count | 910,031 |
+| 快照时间 / Snapshot date | 2026-12-27 |
 
 > 说明：列表由平台公开接口及公开网页线索整理而成，并非全量收录；部分店铺可能尚未收录或已失效，数字随更新变化，以 `data/stats.json` 为准。
 >
