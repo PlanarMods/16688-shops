@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-27 13:12:23 +0800",
+  "generated_at": "2027-01-02 02:49:29 +0800",
   "source": "index16688.db",
-  "rows_exported": 23944,
-  "active_shops": 23944,
-  "active_shops_with_goods": 6771,
+  "rows_exported": 23937,
+  "active_shops": 23937,
+  "active_shops_with_goods": 6800,
   "not_found_shops": 0,
-  "sum_item_count_active": 115510,
-  "sum_sales_count_active": 910031
+  "sum_item_count_active": 120633,
+  "sum_sales_count_active": 955145
 }
